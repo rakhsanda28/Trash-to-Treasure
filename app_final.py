@@ -356,4 +356,5 @@ with tabs[7]:
 # -------------------------------
 # Footer
 # -------------------------------
-st.caption("Circular Economy • Sustainability • Innovation • Professional Prototype")
+st.caption("GenMR")
+
